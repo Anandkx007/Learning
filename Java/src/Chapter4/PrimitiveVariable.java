@@ -1,6 +1,6 @@
 package Chapter4;
 
-public class Variables {
+public class PrimitiveVariable {
 
     /**
      *
@@ -32,7 +32,7 @@ public class Variables {
     /**
      *      Primitive Type ->  char(2bytes), byte(1byte), short(2bytes), int(4bytes), long(8bytes), float(4bytes), double(8bytes), boolean(1bit)
      *
-     *         Kind Of Variables :-
+     *         Kind Of PrimitiveVariable :-
      * * Member / Instance Variable
      * -
      * It is a variable of the class i.e is created when an object of the
